@@ -1,19 +1,23 @@
-######################################
-#Function name = Display()
-#input = 
-#output = 
-#Developer name - Darekar Kalyani rajendra
-#Date - 22/12/2026
-########################################### 
-
 def chkGreater(Value1,Value2):
-    
-    if (value1>value2):
-       return value1
+    if Value1 > Value2:
+        return True
     else:
-        return value2
+        return False
+     
+def main():
+   
+   NO1 = int(input("Enter first number: "))
+   NO2 = int(input("Enter second number: "))
+   Ans = chkGreater(NO1,NO2)
+   if Ans==True:
+       print(NO1,"is Greater")
+   else:
+       print(NO2,"is greater")
+       Ans = chkGreater(NO1,NO2)
+    
 
-chkGreater(10,20)
+if __name__ == "__main__":
+    main()
 
       
     
