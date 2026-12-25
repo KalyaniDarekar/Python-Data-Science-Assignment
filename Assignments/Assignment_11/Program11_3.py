@@ -3,7 +3,7 @@ def CountDigit(no):
     iDigit = 0
     iSum= 0
     
-    if no == -no:
+    if no<0:
         no = -no
     while(no != 0):
         iDigit = no % 10
